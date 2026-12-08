@@ -1,0 +1,12 @@
+body{
+    color-scheme: rgb(68, 15, 15);
+}
+.name{
+    font-family:Sarabun ;
+    font-size: medium;
+    font-weight: 100;
+}
+#name{
+    font-weight: bolder;
+    font-family: Sarabun;
+}
